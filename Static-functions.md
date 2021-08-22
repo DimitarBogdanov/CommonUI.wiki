@@ -3,7 +3,7 @@
 All functions in this page should be called with a dot (`.`) instead of a colon (`:`).
 
 ## CommonUI.new()
-Creates a new instance of CommonUI. This enables you to use methods such as CommonUI:AddComponent().
+Creates a new instance of CommonUI. This enables you to use methods such as [CommonUI:AddComponent()](https://github.com/DimitarBogdanov/CommonUI/wiki/Advanced-usage#commonuiaddcomponentcomponent).
 
 ## CommonUI.DrawBox(x, y, width, height, color)
 This function draws a box of the specified color.
